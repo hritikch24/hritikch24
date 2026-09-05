@@ -3,7 +3,7 @@
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hritik-chaudhary-24a8a4193/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/itzhrc)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/itz_hrc)
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hritikch24.github.io/My-CV/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hritikchaudhary016@gmail.com)
 
@@ -146,10 +146,10 @@ I'm always open to:
 
 ### 📫 Reach Me
 
-- 🌐 **Portfolio**: [mycv.masterops.xyz](https://hritikch24.github.io/My-CV/)
+- 🌐 **Portfolio**: [About.hritik](https://hritikch24.github.io/My-CV/)
 - 📧 **Email**: hritikchaudhary016@gmail.com
 - 💼 **LinkedIn**: [Hritik Chaudhary](https://www.linkedin.com/in/hritik-chaudhary-24a8a4193/)
-- 📸 **Instagram**: [@itzhrc](https://instagram.com/itzhrc)
+- 📸 **Instagram**: [@hritik](https://instagram.com/itz_hrc)
 
 ---
 
