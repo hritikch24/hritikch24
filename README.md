@@ -1,4 +1,4 @@
-# Hi there, I'm Hritik Chaudhary! 👋
+<img width="148" height="148" alt="image" src="https://github.com/user-attachments/assets/91230dca-baa6-43b0-8198-50584f1d224b" /># Hi there, I'm Hritik Chaudhary! 👋
 
 <div align="center">
 
@@ -146,10 +146,13 @@ I'm always open to:
 
 ### 📫 Reach Me
 
-- 🌐 **Portfolio**: [About.hritik](https://hritikch24.github.io/My-CV/)
+- 🌐 **Portfolio**: [About.hritik](https://hritikch24.github.io/)
 - 📧 **Email**: hritikchaudhary016@gmail.com
 - 💼 **LinkedIn**: [Hritik Chaudhary](https://www.linkedin.com/in/hritik-chaudhary-24a8a4193/)
 - 📸 **Instagram**: [@hritik](https://instagram.com/itz_hrc)
+- <img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/585eda28-3e12-40dd-9418-419a70b60bb3" /> **Whatsapp**: [Chat with Hritik](https://wa.me/+917017323865)
+
+
 
 ---
 
